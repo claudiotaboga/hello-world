@@ -1,0 +1,7 @@
+node_modules
+dist
+*.log
+
+# SQLite database + WAL files
+server/data/*.db
+server/data/*.db-*
